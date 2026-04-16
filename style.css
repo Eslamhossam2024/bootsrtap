@@ -1,0 +1,259 @@
+/* start animation */
+        @keyframes floatGlow {
+            0% {
+                transform: translateY(0px) scale(1);
+                text-shadow: 0 0 2px rgba(216, 11, 252, 0.3), 0 0 4px rgba(249, 249, 249, 0.2);
+            }
+            50% {
+                transform: translateY(-8px) scale(1.01);
+                text-shadow: 0 0 12px rgba(209, 0, 170, 0.7), 0 0 8px rgba(138, 2, 145, 0.5);
+            }
+            100% {
+                transform: translateY(0px) scale(1);
+                text-shadow: 0 0 2px rgba(118, 14, 118, 0.3), 0 0 4px rgba(254, 254, 254, 0.2);
+            }
+        }
+/* end animation */
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body{
+    font-family: cursive;
+}
+#nav-bar{
+    position: sticky;
+    top: 0;
+    z-index: 10;
+}
+.navbar{
+    background: linear-gradient(to right , #a517ba , #5f1782);
+    padding: 1px;
+}
+.navbar-brand img{
+    height: 40px;
+    padding-left: 20px;
+}
+.navbar-nav li{
+    padding: 0 10px;
+}
+.navbar-nav li a{
+    color: whitesmoke;
+    font-weight: 600;
+}
+
+/* banner section */
+#banner{
+    background: linear-gradient(to right , #a517ba , #5f1782);
+    color: white;
+    padding-top: 5%;
+}
+.promo-title{
+    font-size: 40px;
+    font-weight: 600;
+    margin-top: 100px;
+    font-family: cursive;
+    animation-name: floatGlow;
+    animation-duration: 2s;
+    animation-iteration-count: infinite;
+    animation-direction: alternate;
+}
+#p{
+    font-family: cursive;
+    animation-name: floatGlow;
+    animation-duration: 2s;
+    animation-iteration-count: infinite;
+    animation-direction: alternate;
+}
+.play-btn{
+    width: 45px;
+    margin: 20px;
+}
+#banner a{
+    color: rgb(218, 216, 216);
+    text-decoration: none;
+    font-family: cursive;
+}
+.bottom-img{
+    width: 100%;
+}
+
+/* services section */
+#services{
+    padding: 80px 0;
+}
+.services-img{
+    width: 100px;
+    margin-top: 20px;
+}
+.services{
+    padding: 20px;
+}
+.services h4{
+    padding: 5px;
+    margin-top: 25px;
+    text-transform: uppercase;
+}
+.title::before{
+    content: '';
+    background: #7b1798;
+    height: 5px;
+    width: 200px;
+    margin-left: auto;
+    margin-right: auto;
+    display: block;
+    transform: translateY(75px);
+}
+.title{
+    transition: 1s;
+    font-family: cursive;
+    font-family: cursive;
+    animation-name: floatGlow;
+    animation-duration: 2s;
+    animation-iteration-count: infinite;
+    animation-direction: alternate;
+}
+
+#services .btn-primary{
+    box-shadow: none;
+    padding: 8px 25px;
+    border: none;
+    border-radius: 20px;
+    background: linear-gradient(to right , #a517ba , #5f1782);
+    font-family: cursive;
+    transition: 1s;
+}
+#services .btn-primary:hover{
+    letter-spacing: 5px;
+    transform: scale(1.1);
+}
+
+/* About Us Section */
+#about-us{
+    padding-bottom: 50px;
+    padding-top: 20px;
+    background: #ffffff;
+}
+.about-title{
+    font-size: 40px;
+    color: #f8f9fa;
+    font-weight: 600;
+    margin-top: 8%;
+    filter: drop-shadow(8px 8px 8px rgb(143, 1, 117));
+    text-shadow: #a517ba 5px 5px 5px;
+}
+#about-us ul li{
+    margin: 10px 0;
+    transition: 1s;
+}
+#about-us ul li:hover{
+    filter: drop-shadow(8px 8px 8px rgb(143, 1, 117));
+    text-shadow: #a517ba 5px 5px 5px;
+    color: #80035c;
+    transform: scale(1.1);
+}
+
+/* Testimonials Section */
+#testimonials{
+    margin: 100px;
+
+}
+.testimonials{
+    border-left:5px solid #7b1798 ;
+    margin-top: 50px;
+    margin-bottom: 50px;
+}
+.testimonials img{
+    height: 60px;
+    width: 60px;
+    border-radius: 50%;
+    margin: 0 10px;
+}
+.user-details{
+    display: inline-block;
+    font-size: 12px;
+}
+#t2{
+    margin: 150px 0px;
+}
+/* social media section */
+#social-media{
+    background: #f8f9fa;
+    padding: 100px 0;
+}
+#social-media p{
+    font-size: 36px;
+    font-weight: 600;
+    margin-bottom: 50px;
+    font-family: cursive;
+}
+.social-icons img{
+    width: 60px;
+    transition: 1s;
+}
+.social-icons a:hover img{
+    transform: translateY(-10px);
+}
+/* footer */
+#footer{
+    background: linear-gradient(to right , #a517ba , #5f1782);
+    color: white;
+}
+.footer-img{
+    width: 100%;
+}
+#gif{
+    display: block;
+    width: 350px;
+    border-radius: 20%;
+}
+.footer-box{
+    padding: 20px;
+}
+.footer-box #demm{
+    width: 120px;
+    margin-bottom: 20px;
+    margin-left: 30%;
+}
+.footer-box #fa{
+    margin-right: 8px;
+    font-size: 25px;
+    height: 40px;
+    width: 40px;
+    text-align: center;
+    padding-top: 7px;
+    border-radius: 40%;
+    background: linear-gradient(to right , #a517ba , #5f1782);
+}
+.footer-box .form-control{
+    box-shadow: none;
+    border: none;
+    border-radius: 0;
+    margin-top: 25px;
+    width: 250px;
+}
+.footer-box .btn-primary{
+    margin-top: 30px;
+    box-shadow: none;
+    padding: 8px 25px;
+    border: none;
+    border-radius: 20px;
+    background: linear-gradient(to right , #a517ba , #5f1782);
+    font-family: cursive;
+    transition: 1s;
+}
+.footer-box .btn-primary:hover{
+    letter-spacing: 5px;
+    transform: scale(1.1);
+}
+#hr{
+    background-color: #fff;
+}
+.copy-right{
+    margin-bottom: 0;
+    padding-bottom: 20px;
+    text-align: center;
+    font-family: cursive;
+    font-weight: 600;
+}
